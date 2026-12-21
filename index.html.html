@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bánh quy Giáng sinh dễ làm, nguyên liệu mua ở siêu thị</title>
+<meta name="claude:search" content="Trang công thức tiếng Việt về bánh quy Giáng sinh làm tại nhà. Có ba công thức ít nguyên liệu (bánh quy bơ đường, bơ đậu phộng, chuối yến mạch), ba vị bánh crinkle (cacao, red velvet, socola), danh sách đi chợ tự tạo và mẹo nướng cho bếp nhỏ. Giao diện Giáng sinh với đèn dây nhấp nháy, tuyết rơi nhẹ, xanh thông và đỏ nam việt quất, dễ đọc trên điện thoại.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap&subset=vietnamese">
+<style>
+:root{--bg:#F2F6F1;--ink:#1B2A24;--mute:#4D5F56;--card:#fff;--line:#D2DDD4;--pine:#1F4A3A;--cran:#B02A43;--butter:#F2C46B;--onpine:#F2F6F1;--hero-bg:#143528;--hero-ink:#F6F3EA;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111916;--ink:#E7EFE9;--mute:#9FB3A7;--card:#1A2520;--line:#2D3C34;--pine:#8CCBB0;--cran:#EE7189;--onpine:#102019;--hero-bg:#0E241B;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#111916;--ink:#E7EFE9;--mute:#9FB3A7;--card:#1A2520;--line:#2D3C34;--pine:#8CCBB0;--cran:#EE7189;--onpine:#102019;--hero-bg:#0E241B;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 "Be Vietnam Pro",system-ui,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0}
+a{color:var(--pine)}
+:focus-visible{outline:3px solid var(--cran);outline-offset:2px}
+header{padding:56px 0 40px}
+h1{font-size:clamp(2.2rem,6vw,3.9rem);font-weight:800;max-width:15ch;letter-spacing:-.01em}
+.lead{max-width:60ch;color:var(--mute);margin:18px 0 0}
+.cookies{display:flex;gap:18px;flex-wrap:wrap;margin-top:34px}
+.ck{width:112px;height:112px;border-radius:50%;display:grid;place-items:center;text-align:center;font:600 .8rem/1.25 "Be Vietnam Pro",sans-serif;color:#3a2412;padding:10px;
+background:radial-gradient(circle at 28% 30%,#5b3a22 0 5px,transparent 6px),radial-gradient(circle at 70% 62%,#5b3a22 0 5px,transparent 6px),radial-gradient(circle at 40% 78%,#5b3a22 0 4px,transparent 5px),var(--c);box-shadow:inset 0 -6px 0 rgba(0,0,0,.12)}
+.ck:nth-child(1){--c:#F2C46B}.ck:nth-child(2){--c:#D79B55}.ck:nth-child(3){--c:#E7CFA0}.ck:nth-child(4){--c:#6B4A35;color:#F5E9DC}.ck:nth-child(5){--c:#B3303F;color:#FBEAEA}.ck:nth-child(6){--c:#4A2D20;color:#F5E9DC}
+section{padding:36px 0}
+h2{font-size:clamp(1.6rem,3.6vw,2.3rem);margin-bottom:8px}
+.sub{color:var(--mute);margin:0 0 24px;max-width:62ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--cran);border-radius:14px;padding:22px}
+.card h3{font-size:1.45rem}
+.tag{color:var(--mute);margin:4px 0 14px;font-size:.95rem}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.9rem;color:var(--mute);margin:0 0 14px;padding:0;list-style:none}
+.card ul.ing{margin:0 0 14px;padding-left:1.1em}
+.card ul.ing li{margin:2px 0}
+.card ul.ing span{color:var(--mute)}
+details{border-top:1px solid var(--line);padding:10px 0}
+summary{cursor:pointer;font-weight:600}
+details ol{padding-left:1.2em;margin:10px 0 0}
+details li{margin:6px 0}
+.note{background:color-mix(in srgb,var(--butter) 28%,transparent);border-radius:8px;padding:10px 12px;font-size:.95rem;margin-top:10px}
+.add{margin-top:14px;width:100%;font:600 1rem "Be Vietnam Pro",sans-serif;padding:12px 16px;border-radius:10px;border:2px solid var(--pine);background:transparent;color:var(--pine);cursor:pointer}
+.add[aria-pressed="true"]{background:var(--pine);color:var(--onpine)}
+#list{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+#list ul{list-style:none;margin:0;padding:0}
+#list li{padding:9px 0;border-bottom:1px solid var(--line)}
+#list li:last-child{border-bottom:0}
+#list label{display:flex;gap:12px;align-items:flex-start;cursor:pointer}
+#list input{margin-top:6px;width:18px;height:18px;accent-color:var(--cran)}
+#list input:checked+span{text-decoration:line-through;color:var(--mute)}
+#list small{display:block;color:var(--mute)}
+.empty{color:var(--mute);margin:0}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.tips div{border-left:4px solid var(--cran);padding-left:16px}
+.tips h3{font-size:1.15rem;margin-bottom:4px}
+.tips p{margin:0;color:var(--mute)}
+footer{padding:36px 0 56px;color:var(--mute);font-size:.92rem;border-top:1px solid var(--line)}
+footer ul{padding-left:1.1em}
+.hero{position:relative;overflow:hidden;background:var(--hero-bg);color:var(--hero-ink);padding-top:78px}
+.hero .wrap{position:relative;z-index:1}
+.hero .lead{color:#C7D8CD}
+.lights{position:absolute;left:0;right:0;top:0;height:44px;z-index:1;filter:drop-shadow(0 0 5px rgba(255,220,150,.55));background:radial-gradient(circle at 20px 20px,#E5484D 0 6px,transparent 7px),radial-gradient(circle at 60px 24px,#F2C46B 0 6px,transparent 7px),radial-gradient(circle at 100px 20px,#5FC48E 0 6px,transparent 7px),radial-gradient(circle at 140px 24px,#6DB6F2 0 6px,transparent 7px),linear-gradient(#050f0a,#050f0a) 0 10px/100% 2px no-repeat;background-size:160px 44px,160px 44px,160px 44px,160px 44px,100% 2px}
+.snow{position:absolute;inset:0;pointer-events:none;z-index:0;opacity:.7;background:radial-gradient(circle at 30px 40px,#fff 0 2px,transparent 3px),radial-gradient(circle at 110px 120px,#fff 0 1.5px,transparent 2.5px),radial-gradient(circle at 70px 190px,#fff 0 2.5px,transparent 3.5px);background-size:140px 220px,200px 260px,170px 300px}
+@media (prefers-reduced-motion:no-preference){.lights{animation:tw 2.8s ease-in-out infinite alternate}@keyframes tw{from{opacity:.65}to{opacity:1}}.snow{animation:fall 14s linear infinite}@keyframes fall{to{background-position:0 220px,0 260px,0 300px}}}
+.cane{height:10px;background:repeating-linear-gradient(135deg,var(--cran) 0 14px,#F6F3EA 14px 28px)}
+h2::before{content:"";display:inline-block;width:.7em;height:.7em;margin-right:.45em;background:var(--cran);clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+#crinkle .card{border-top-color:var(--pine)}
+.greet{font:800 1.5rem/1.3 Fraunces,Georgia,serif;color:var(--cran);margin:0 0 14px}
+</style>
+</head>
+<body>
+<header class="hero"><div class="lights" aria-hidden="true"></div><div class="snow" aria-hidden="true"></div><div class="wrap">
+  <h1>Bánh quy Giáng sinh làm tại nhà, ít nguyên liệu, mua ở siêu thị gần nhà</h1>
+  <p class="lead">Sáu công thức nhỏ, dễ làm, dùng nguyên liệu có ở tạp hóa, Bách Hóa Xanh, WinMart, Co.opmart hay bất kỳ siêu thị nào. Chọn công thức, thêm vào danh sách, rồi đi chợ một lần là đủ.</p>
+  <div class="cookies" aria-hidden="true"><div class="ck">Bơ đường</div><div class="ck">Bơ đậu phộng</div><div class="ck">Chuối yến mạch</div><div class="ck">Crinkle cacao</div><div class="ck">Crinkle red velvet</div><div class="ck">Crinkle socola</div></div>
+</div></header>
+<div class="cane" aria-hidden="true"></div>
+<div class="wrap">
+
+<section aria-labelledby="ct">
+  <h2 id="ct">Ba công thức cơ bản</h2>
+  <p class="sub">Xếp theo độ đơn giản: càng về sau càng ít nguyên liệu. Đơn vị cup được quy đổi gần đúng sang gam để bạn cân bằng cân bếp.</p>
+  <div class="grid" id="recipes"></div>
+</section>
+
+<section aria-labelledby="ck">
+  <h2 id="ck">Bánh crinkle 3 vị</h2>
+  <p class="sub">Bánh crinkle có lớp đường bột trắng nứt ra như tuyết, lộ phần ruột sẫm màu bên trong, rất hợp đặt lên đĩa bánh Giáng sinh. Vị cacao chỉ dùng bột cacao, vị red velvet dùng ít cacao và thêm màu đỏ, vị socola dùng cả socola tan chảy lẫn bột cacao. Mẹo chung cho cả ba: lăn bánh qua đường cát trước, rồi lăn đường bột thật dày và cho vào lò ngay để lớp trắng không bị tan.</p>
+  <p class="sub">Bột cacao không đường, màu thực phẩm đỏ và socola nấu bánh nên kiểm tra trước. Nếu siêu thị gần nhà không có, các cửa hàng nguyên liệu làm bánh thường bán.</p>
+  <div class="grid" id="crinkle"></div>
+</section>
+
+<section aria-labelledby="dl">
+  <h2 id="dl">Danh sách đi chợ</h2>
+  <p class="sub">Danh sách gộp nguyên liệu của các công thức bạn chọn.</p>
+  <div id="list" aria-live="polite"></div>
+</section>
+
+<section aria-labelledby="mt">
+  <h2 id="mt">Mẹo cho bếp nhỏ</h2>
+  <div class="tips">
+    <div><h3>Không có lò nướng</h3><p>Nồi chiên không dầu dùng được cho bánh quy nhỏ. Thường nên hạ nhiệt khoảng 10 đến 20 °C so với công thức và kiểm tra bánh sớm hơn. Đây là mẹo chung, mỗi nồi một khác nên hãy canh chừng mẻ đầu.</p></div>
+    <div><h3>Không có giấy nến</h3><p>Lót khay bằng giấy bạc quét một lớp bơ mỏng. Để bánh nguội hẳn rồi mới gỡ để khỏi vỡ.</p></div>
+    <div><h3>Bảo quản khi trời ẩm</h3><p>Chờ bánh nguội hoàn toàn rồi cho vào hộp kín. Để ở nhiệt độ phòng, các công thức này giữ được khoảng 4 đến 5 ngày. Bột bánh quy bơ đậu phộng chưa nướng có thể trữ đông.</p></div>
+    <div><h3>Làm quà tặng</h3><p>Nếu cho bánh bơ đậu phộng, hãy ghi chú trên hộp để người dị ứng đậu phộng biết.</p></div>
+  </div>
+</section>
+</div>
+
+<footer><div class="wrap">
+  <p class="greet">Chúc bạn một mùa Giáng sinh ấm áp và thơm mùi bánh nướng!</p>
+  <p>Các công thức được tổng hợp từ internet, viết lại bằng tiếng Việt và quy đổi đơn vị. Thời gian nướng chỉ mang tính tham khảo vì mỗi lò một khác. Hãy xem trang gốc để có thêm ảnh và mẹo:</p>
+  <ul>
+    <li><a href="https://www.mashed.com/290946/sugar-cookies">Bánh quy bơ đường (Mashed)</a> và <a href="https://bellyfull.net/easy-sugar-cookie-recipe/">Belly Full</a></li>
+    <li><a href="https://dearcrissy.com/3-ingredient-peanut-butter-cookies/">Bánh quy bơ đậu phộng (Dear Crissy)</a> và <a href="https://www.cookingclassy.com/3-ingredient-peanut-butter-cookies/">Cooking Classy</a></li>
+    <li><a href="https://www.rachaelrayshow.com/recipe/Banana-Oatmeal-Cookies?amp">Bánh quy chuối yến mạch (Rachael Ray Show)</a> và <a href="https://kirbiecravings.com/?p=34074">Kirbie Cravings</a></li>
+    <li><a href="https://www.biggerbolderbaking.com/chocolate-crinkle-cookies/">Bánh crinkle cacao (Bigger Bolder Baking)</a></li>
+    <li><a href="https://www.livewellbakeoften.com/red-velvet-crinkle-cookies/">Bánh crinkle red velvet (Live Well Bake Often)</a></li>
+    <li><a href="https://feelgoodfoodie.net/recipe/chocolate-crinkle-cookies/">Bánh crinkle socola (Feel Good Foodie)</a></li>
+  </ul>
+</div></footer>
+
+<script>
+var R=[
+{id:'bo',name:'Bánh quy bơ đường',tag:'Cổ điển, mềm, dễ trang trí',meta:['165 °C','10–12 phút','16–20 cái'],
+ ing:[['flour','Bột mì đa dụng','≈ 250 g (2 cup)'],['sugar','Đường cát trắng','≈ 150 g (¾ cup)'],['butter','Bơ lạt, để mềm','≈ 115 g (½ cup)'],['egg','Trứng gà','1 quả'],['vanilla','Tinh chất vani','1 muỗng cà phê'],['bp','Bột nở (baking powder)','¼ muỗng cà phê'],['bs','Muối nở (baking soda)','½ muỗng cà phê']],
+ steps:['Đánh bơ với đường đến khi mịn và hơi bông.','Cho trứng và vani vào, đánh đều.','Trộn bột mì với bột nở và muối nở, rồi cho vào trộn đến khi thành khối bột.','Vo viên, lăn qua một lớp đường (hoặc đường màu, cốm rắc cho đúng không khí Giáng sinh), xếp lên khay lót giấy cách nhau vài cm.','Nướng ở 165 °C khoảng 10 đến 12 phút, lấy ra khi mép bánh vừa vàng. Để nguội vài phút trên khay rồi chuyển sang vỉ.'],
+ tip:'Bột dính tay thì cho vào tủ lạnh 20 đến 30 phút rồi vo tiếp.'},
+{id:'pb',name:'Bánh quy bơ đậu phộng',tag:'Chỉ 3 nguyên liệu, không cần bột mì',meta:['175 °C','khoảng 10 phút','khoảng 24 cái'],
+ ing:[['pb','Bơ đậu phộng loại mịn (creamy)','≈ 250 g (1 cup)'],['sugar','Đường cát trắng','≈ 200 g (1 cup)'],['egg','Trứng gà cỡ lớn','1 quả']],
+ steps:['Đánh tan trứng trước, rồi cho bơ đậu phộng và đường vào trộn thật đều.','Vo thành viên nhỏ, xếp lên khay lót giấy.','Dùng nĩa ấn nhẹ lên mỗi viên, tạo vân caro để bánh chín đều.','Nướng ở 175 °C khoảng 10 phút đến khi vàng nhạt.','Để bánh nằm trên khay vài phút cho se lại, rồi chuyển sang vỉ nguội.'],
+ tip:'Dùng bơ đậu phộng loại mịn, loại có hạt làm bột khó mịn. Đừng bỏ trứng và đừng nướng quá lâu vì bánh sẽ khô và vụn. Bánh không chứa bột mì nhưng có đậu phộng.'},
+{id:'bn',name:'Bánh quy chuối yến mạch',tag:'Rẻ nhất, 2 nguyên liệu, không thêm đường',meta:['175 °C','12–15 phút','khoảng 14–16 cái'],
+ ing:[['banana','Chuối chín nẫu, nghiền nhuyễn','≈ 2 quả (1 cup)'],['oats','Yến mạch ăn liền','1 cup']],
+ steps:['Nghiền chuối thật nhuyễn.','Trộn yến mạch vào đến khi hỗn hợp quyện lại.','Xúc từng thìa lên khay lót giấy và dàn dẹt nhẹ, vì bánh sẽ không tự nở rộng.','Nướng ở 175 °C đến khi vàng nhạt, khoảng 12 đến 15 phút, nên canh từ phút thứ 10.','Để nguội hẳn rồi dùng thìa dẹt gỡ bánh ra.'],
+ tip:'Chuối càng chín càng ngọt. Muốn thêm hương vị, thêm một nhúm nhỏ socola chip, nho khô, dừa nạo, hạt cắt nhỏ hoặc bột quế. Đừng thêm quá nhiều để bánh còn kết dính.'}
+];
+var chosen={};
+var C=[
+{id:'ca',name:'Bánh crinkle cacao',tag:'Cacao đậm, ruột mềm như brownie, dùng dầu ăn nên không cần máy đánh',meta:['175 °C','10–12 phút','khoảng 30 cái','ủ lạnh 2 giờ'],
+ ing:[['sugar','Đường cát trắng','≈ 450 g (2 cup)'],['cocoa','Bột cacao không đường, rây mịn','≈ 115 g (1 cup)'],['oil','Dầu ăn','120 ml (½ cup)'],['egg','Trứng gà','4 quả'],['vanilla','Tinh chất vani','2 muỗng cà phê'],['flour','Bột mì đa dụng','≈ 285 g (2 cup)'],['bp','Bột nở (baking powder)','2 muỗng cà phê'],['salt','Muối','½ muỗng cà phê'],['icing','Đường bột (để lăn bánh)','≈ 57 g (½ cup)']],
+ steps:['Trộn đều đường, bột cacao, trứng, dầu ăn và vani trong một tô đến khi mịn.','Ở tô khác, trộn bột mì, bột nở và muối.','Cho từ từ phần bột vào hỗn hợp ướt, trộn vừa đến khi không còn vệt bột. Bọc kín tô và để ngăn mát ít nhất 2 giờ (bột để được tối đa 5 ngày).','Làm nóng lò 175 °C (lò có quạt đối lưu thì 160 °C), lót khay giấy nến.','Chia bột thành viên khoảng 35 g, lăn thật dày qua đường bột, xếp cách nhau khoảng 5 cm.','Nướng 10 đến 12 phút, lấy ra khi mép bánh đã se nhưng giữa còn mềm. Để nguội 10 phút trên khay rồi chuyển sang vỉ.'],
+ tip:'Đừng bỏ bước ủ lạnh: bột này mềm và dính, ủ lạnh giúp dễ vo và bánh nứt đẹp. Nướng ngay sau khi lăn đường bột, để lâu đường sẽ thấm vào bột và biến mất. Nếu dùng lò thường, quay khay giữa chừng và kiểm tra từ phút thứ 10. Bánh nguội để hộp kín, giữ được khoảng 3 ngày.'},
+{id:'rv',name:'Bánh crinkle red velvet',tag:'Màu đỏ nổi bật, vị cacao nhẹ, không cần ủ lạnh',meta:['180 °C','10–12 phút','khoảng 24 cái','không cần ủ lạnh'],
+ ing:[['flour','Bột mì đa dụng','≈ 220 g (1¾ cup)'],['cocoa','Bột cacao không đường','≈ 16 g (3 muỗng canh)'],['bp','Bột nở (baking powder)','1½ muỗng cà phê'],['salt','Muối','¼ muỗng cà phê'],['butter','Bơ lạt, để mềm','≈ 115 g (½ cup)'],['brown','Đường nâu','≈ 150 g (¾ cup, nén chặt)'],['sugar','Đường cát trắng','≈ 100 g (50 g vào bột, 50 g để lăn)'],['egg','Trứng gà','1 quả và 1 lòng đỏ'],['vanilla','Tinh chất vani','1 muỗng cà phê'],['color','Màu thực phẩm đỏ','1 muỗng canh (loại nước)'],['icing','Đường bột (để lăn bánh)','≈ 60 g (½ cup)']],
+ steps:['Làm nóng lò 180 °C, lót khay giấy nến.','Rây bột mì với bột cacao, rồi trộn thêm bột nở và muối.','Đánh bơ với đường nâu và 50 g đường cát đến khi quyện, khoảng 1 đến 2 phút.','Cho trứng, lòng đỏ, vani và màu thực phẩm đỏ vào trộn đều.','Cho phần bột vào, trộn vừa đến khi thành khối, đừng trộn quá lâu.','Chia thành viên, lăn qua 50 g đường cát còn lại, rồi lăn dày đường bột. Xếp cách nhau khoảng 5 cm.','Nướng 10 đến 12 phút đến khi mặt bánh se. Để nguội 5 đến 10 phút trên khay rồi chuyển sang vỉ.'],
+ tip:'Công thức dùng màu dạng nước. Nếu dùng màu gel thì chỉ cần khoảng 1 đến 2 muỗng cà phê, cho nhiều có thể làm bánh có vị lạ. Đong bột bằng cách xúc nhẹ rồi gạt ngang, bột nhiều quá bánh sẽ không nở ra. Bánh nguội giữ trong hộp kín khoảng 5 ngày.'},
+{id:'sc',name:'Bánh crinkle socola',tag:'Dùng cả socola tan chảy và bột cacao, ruột dẻo mịn',meta:['175 °C','10 phút','khoảng 24 cái','ủ lạnh 1 giờ'],
+ ing:[['butter','Bơ lạt, để mềm','≈ 115 g (½ cup)'],['chips','Socola nấu bánh hoặc chocolate chip','≈ 85 g (½ cup)'],['cocoa','Bột cacao không đường','≈ 45 g (½ cup)'],['egg','Trứng gà','2 quả'],['brown','Đường nâu','≈ 130 g (⅔ cup, nén chặt)'],['sugar','Đường cát trắng','≈ 65 g (⅓ cup) và 2 muỗng canh để lăn'],['vanilla','Tinh chất vani','1 muỗng cà phê'],['flour','Bột mì đa dụng','≈ 220 g (1¾ cup)'],['bp','Bột nở (baking powder)','1 muỗng cà phê'],['bs','Muối nở (baking soda)','¼ muỗng cà phê'],['salt','Muối','¼ muỗng cà phê'],['icing','Đường bột (để lăn bánh)','≈ 40 g (⅓ cup)']],
+ steps:['Cho bơ và socola vào nồi nhỏ đáy dày, đun lửa nhỏ 3 đến 5 phút, khuấy đều đến khi tan. Tắt bếp, để nguội bớt rồi trộn bột cacao vào cho mịn.','Đánh trứng với đường nâu và đường cát khoảng 3 phút đến khi sáng màu, rồi cho vani vào.','Đổ hỗn hợp socola vào, trộn ở tốc độ thấp. Cho bột mì, bột nở, muối nở và muối vào, trộn đến khi gần hết vệt bột.','Dùng muỗng xúc chia thành khoảng 24 viên trên khay lót giấy nến, cho vào ngăn mát khoảng 1 giờ đến khi bột cứng lại.','Làm nóng lò 175 °C. Vo tròn từng viên, lăn nhẹ qua đường cát rồi phủ thật dày đường bột.','Nướng 10 phút đến khi bánh nở và nứt mặt. Để nguội hẳn trên khay.'],
+ tip:'Chỉ lăn đường bột ngay trước khi nướng để lớp trắng không bị ẩm và tan. Lấy bánh ra khi còn hơi mềm, bánh sẽ se lại khi nguội; nướng quá lâu bánh sẽ khô. Để hộp kín ở nhiệt độ phòng khoảng 4 ngày.'}
+];
+var ALL=R.concat(C);
+function build(list,rc){
+list.forEach(function(r){
+  var c=document.createElement('article');c.className='card';
+  c.innerHTML='<h3>'+r.name+'</h3><p class="tag">'+r.tag+'</p><ul class="meta">'+r.meta.map(function(m){return '<li>'+m+'</li>'}).join('')+'</ul>'+
+  '<ul class="ing">'+r.ing.map(function(i){return '<li>'+i[1]+' <span>'+i[2]+'</span></li>'}).join('')+'</ul>'+
+  '<details><summary>Cách làm</summary><ol>'+r.steps.map(function(s){return '<li>'+s+'</li>'}).join('')+'</ol><div class="note">'+r.tip+'</div></details>'+
+  '<button class="add" type="button" aria-pressed="false" data-id="'+r.id+'">Thêm vào danh sách</button>';
+  rc.appendChild(c);
+});
+rc.addEventListener('click',function(e){
+  var b=e.target.closest('.add');if(!b)return;
+  var id=b.getAttribute('data-id');chosen[id]=!chosen[id];
+  b.setAttribute('aria-pressed',chosen[id]?'true':'false');
+  b.textContent=chosen[id]?'Đã thêm vào danh sách':'Thêm vào danh sách';
+  draw();
+});
+}
+build(R,document.getElementById('recipes'));
+build(C,document.getElementById('crinkle'));
+function draw(){
+  var items={},order=[];
+  ALL.forEach(function(r){if(!chosen[r.id])return;r.ing.forEach(function(i){
+    if(!items[i[0]]){items[i[0]]={name:i[1].replace(/, .*$/,'').replace(/ loại.*$/,'').replace(/ cỡ lớn/,''),use:[]};order.push(i[0]);}
+    items[i[0]].use.push(r.name+': '+i[2]);});});
+  var el=document.getElementById('list');
+  if(!order.length){el.innerHTML='<p class="empty">Chưa có công thức nào. Bấm “Thêm vào danh sách” ở một công thức phía trên để bắt đầu.</p>';return;}
+  el.innerHTML='<ul>'+order.map(function(k){return '<li><label><input type="checkbox"><span>'+items[k].name+'<small>'+items[k].use.join(' · ')+'</small></span></label></li>'}).join('')+'</ul>';
+}
+draw();
+</script>
+</body>
+</html>
